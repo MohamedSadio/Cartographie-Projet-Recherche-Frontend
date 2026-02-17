@@ -1,0 +1,74 @@
+.domaine-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.domaine-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.domaine-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.domaine-color {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.domaine-header h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #2c3e50;
+}
+
+.domaine-description {
+  color: #555;
+  font-size: 14px;
+  margin: 12px 0;
+  line-height: 1.5;
+}
+
+.domaine-stats {
+  display: flex;
+  gap: 12px;
+  margin: 12px 0;
+  font-size: 13px;
+}
+
+.domaine-stats .stat {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #f8f9fa;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: #666;
+}
+
+.domaine-stats svg {
+  flex-shrink: 0;
+}
+
+.domaine-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #eee;
+}
+
+.domaine-actions .btn {
+  flex: 1;
+  padding: 8px 12px;
+  font-size: 13px;
+}
